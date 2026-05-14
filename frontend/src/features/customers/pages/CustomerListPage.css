@@ -1,0 +1,43 @@
+.customer-list {
+  padding: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.customer-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.customer-list__header a {
+  text-decoration: none;
+}
+
+.customer-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.customer-list__filters {
+  margin-bottom: 1rem;
+}
+
+.customer-list__name {
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+}
+
+.customer-list__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .customer-list {
+    padding: 1rem;
+  }
+}

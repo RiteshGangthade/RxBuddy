@@ -1,0 +1,128 @@
+.bill-list {
+  padding: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.bill-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.bill-list__header a {
+  text-decoration: none;
+}
+
+.bill-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+/* ── Summary ── */
+
+.bill-list__summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.bill-list__summary-loading {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.bill-list__summary-card {
+  text-align: center;
+}
+
+.bill-list__summary-label {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.bill-list__summary-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+}
+
+/* ── Filters ── */
+
+.bill-list__filters {
+  margin-bottom: 1rem;
+}
+
+.bill-list__filter-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.bill-list__filter-row .select-field {
+  min-width: 180px;
+}
+
+/* ── Table ── */
+
+.bill-list__bill-link {
+  color: var(--color-primary, #3b82f6);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bill-list__bill-link:hover {
+  text-decoration: underline;
+}
+
+.bill-list__balance--due {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.bill-list__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1024px) {
+  .bill-list__summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bill-list {
+    padding: 1rem;
+  }
+
+  .bill-list__summary {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bill-list__filter-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bill-list__filter-row .select-field {
+    min-width: unset;
+  }
+}
+
+@media (max-width: 480px) {
+  .bill-list__summary {
+    grid-template-columns: 1fr;
+  }
+}

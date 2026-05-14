@@ -1,0 +1,16 @@
+name,phone,email,addressLine,city,state,pincode,gender,customerType,allergies,notes
+Rajesh Kumar,9876543210,rajesh.kumar@gmail.com,42 MG Road,Pune,Maharashtra,411001,MALE,REGULAR,Penicillin,Regular customer since 2024
+Sunita Devi,9876543211,sunita.devi@yahoo.com,15 Station Road,Pandharpur,Maharashtra,413304,FEMALE,REGULAR,,Senior citizen - needs monthly BP medicines
+Amit Patil,9876543212,,78 Shivaji Nagar,Solapur,Maharashtra,413001,MALE,WHOLESALE,,Wholesale buyer - runs 2 medical stores
+Priya Sharma,9876543213,priya.s@gmail.com,23 Laxmi Colony,Pune,Maharashtra,411038,FEMALE,REGULAR,Sulfonamides,Diabetic patient - regular Metformin buyer
+Mohammed Ismail,9876543214,,90 Nehru Chowk,Barshi,Maharashtra,413401,MALE,REGULAR,,
+Anjali Kulkarni,9876543215,anjali.k@hotmail.com,5 Tilak Road,Pune,Maharashtra,411030,FEMALE,VIP,,VIP customer - high monthly purchases
+Ganesh Mane,9876543216,,112 MIDC Area,Solapur,Maharashtra,413006,MALE,WHOLESALE,,Wholesale - hospital pharmacy supplier
+Rekha Jadhav,9876543217,,34 Market Yard,Pandharpur,Maharashtra,413304,FEMALE,REGULAR,Aspirin,Asthma patient
+Suresh Deshmukh,9876543218,suresh.d@gmail.com,67 Civil Lines,Latur,Maharashtra,413512,MALE,REGULAR,,Monthly medicine pickup
+Pooja Nair,9876543219,,8 Gandhi Nagar,Pune,Maharashtra,411016,FEMALE,REGULAR,,
+Ramesh Gaikwad,9876543220,,45 Bus Stand Road,Tuljapur,Maharashtra,413601,MALE,REGULAR,Ibuprofen,Allergic to NSAIDs
+Savita Bhosale,9876543221,savita.b@gmail.com,22 College Road,Pandharpur,Maharashtra,413304,FEMALE,REGULAR,,Teacher - regular vitamins buyer
+Arun Shinde,9876543222,,89 Industrial Estate,Solapur,Maharashtra,413002,MALE,WHOLESALE,,Bulk orders for factory medical room
+Meena Kamble,9876543223,,3 Temple Street,Pandharpur,Maharashtra,413304,FEMALE,REGULAR,,Elderly - needs home delivery
+Vijay Pawar,9876543224,vijay.p@yahoo.com,56 New Bypass,Pune,Maharashtra,411041,MALE,VIP,Erythromycin,Company owner - VIP account

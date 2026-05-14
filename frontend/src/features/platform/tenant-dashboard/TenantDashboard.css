@@ -1,0 +1,139 @@
+.tenant-dashboard {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tenant-dashboard__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.tenant-dashboard__header {
+  margin-bottom: 1.5rem;
+}
+
+.tenant-dashboard__title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+/* ── Stat Cards ── */
+
+.tenant-dashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tenant-dashboard__stat-card {
+  border-left: 4px solid transparent;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.tenant-dashboard__stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.tenant-dashboard__stat-card--sales { border-left-color: var(--color-success); }
+.tenant-dashboard__stat-card--bills { border-left-color: var(--color-primary); }
+.tenant-dashboard__stat-card--stock { border-left-color: var(--color-warning); }
+.tenant-dashboard__stat-card--notifications { border-left-color: #8b5cf6; }
+
+.tenant-dashboard__stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: var(--font-weight-semibold);
+}
+
+.tenant-dashboard__stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  animation: countUp 0.4s ease forwards;
+}
+
+.tenant-dashboard__stat-value--warning {
+  color: var(--color-warning);
+}
+
+/* ── Quick Actions ── */
+
+.tenant-dashboard__quick-actions {
+  margin-bottom: 1.5rem;
+}
+
+.tenant-dashboard__section-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 1rem 0;
+}
+
+.tenant-dashboard__actions-grid {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tenant-dashboard__actions-grid a {
+  text-decoration: none;
+}
+
+/* ── Recent Bills ── */
+
+.tenant-dashboard__recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.tenant-dashboard__recent-header .tenant-dashboard__section-title {
+  margin: 0;
+}
+
+.tenant-dashboard__recent-placeholder {
+  text-align: center;
+  padding: 2rem;
+  color: var(--color-text-secondary);
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 1024px) {
+  .tenant-dashboard__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .tenant-dashboard {
+    padding: 1rem;
+  }
+
+  .tenant-dashboard__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .tenant-dashboard__actions-grid {
+    flex-direction: column;
+  }
+
+  .tenant-dashboard__actions-grid .btn {
+    width: 100%;
+  }
+}

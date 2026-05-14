@@ -1,0 +1,155 @@
+# RXBuddy V2 Application Configuration
+spring:
+  profiles:
+    active: dev
+  application:
+    name: rxbuddy
+
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          time_zone: Asia/Kolkata
+
+  # Flyway Migration
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+    validate-on-migrate: true
+
+  # Jackson JSON
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+    time-zone: Asia/Kolkata
+    date-format: yyyy-MM-dd HH:mm:ss
+
+  # Redis Cache
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: 5000ms
+  cache:
+    type: redis
+    redis:
+      time-to-live: 600000
+      cache-null-values: false
+
+  # Kafka
+  kafka:
+    bootstrap-servers: ${SPRING_KAFKA_BOOTSTRAP_SERVERS:localhost:29092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      acks: all
+      retries: 3
+      properties:
+        spring.json.add.type.headers: false
+    consumer:
+      group-id: rxbuddy-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: com.rxbuddy.*
+        spring.json.use.type.headers: false
+
+  # Spring Batch
+  batch:
+    jdbc:
+      initialize-schema: always
+    job:
+      enabled: false
+
+  # File Upload
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# Server Configuration
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Actuator Endpoints
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+    prometheus:
+      enabled: true
+  metrics:
+    tags:
+      application: rxbuddy
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+
+# OpenAPI/Swagger
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+# Application Custom Properties
+app:
+  jwt:
+    secret: ${JWT_SECRET:rxbuddy-v2-256-bit-secret-key-change-in-production-min-32-chars!}
+    expiration: ${JWT_EXPIRATION:900000}
+    refresh-expiration: ${JWT_REFRESH_EXPIRATION:604800000}
+    issuer: rxbuddy
+
+  encryption:
+    master-key: ${ENCRYPTION_MASTER_KEY:rxbuddy-master-encryption-key-32c}
+    algorithm: AES/GCM/NoPadding
+
+  file:
+    upload-path: ${FILE_UPLOAD_PATH:./uploads}
+    allowed-extensions: jpg,jpeg,png,gif,pdf
+
+  minio:
+    endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+    access-key: ${MINIO_ACCESS_KEY:rxbuddyminio}
+    secret-key: ${MINIO_SECRET_KEY:rxbuddyminio123}
+    bucket: ${MINIO_BUCKET:rxbuddy}
+
+  ai:
+    enabled: ${AI_ENABLED:false}
+    gemini-api-key: ${GEMINI_API_KEY:}
+    gemini-model: ${GEMINI_MODEL:gemini-2.0-flash}
+
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173,http://localhost:5174}
+    allowed-methods: GET,POST,PUT,DELETE,PATCH,OPTIONS
+    allowed-headers: "*"
+    max-age: 3600
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.rxbuddy: INFO
+    org.springframework.security: INFO
+    org.hibernate.SQL: WARN

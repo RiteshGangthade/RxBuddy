@@ -1,0 +1,129 @@
+.reports-page {
+  padding: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reports-page__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0 0 1.5rem;
+}
+
+/* ── Tabs ── */
+
+.reports-page__tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--color-border, #e2e8f0);
+  margin-bottom: 1.5rem;
+}
+
+.reports-page__tab {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-secondary, #64748b);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.reports-page__tab:hover {
+  color: var(--color-text, #1a1a2e);
+}
+
+.reports-page__tab--active {
+  color: var(--color-primary, #6366f1);
+  border-bottom-color: var(--color-primary, #6366f1);
+}
+
+/* ── Date Range ── */
+
+.reports-page__date-range {
+  margin-bottom: 1.5rem;
+}
+
+.reports-page__date-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+/* ── Content ── */
+
+.reports-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.reports-page__spinner {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+/* ── Summary Cards ── */
+
+.reports-page__summary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.reports-page__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.reports-page__stat-label {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.reports-page__stat-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+}
+
+.reports-page__stat-value--danger {
+  color: #dc2626;
+}
+
+.reports-page__stat-value--success {
+  color: #16a34a;
+}
+
+.reports-page__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 1rem;
+  }
+
+  .reports-page__summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reports-page__date-row {
+    flex-direction: column;
+  }
+
+  .reports-page__tabs {
+    overflow-x: auto;
+  }
+}

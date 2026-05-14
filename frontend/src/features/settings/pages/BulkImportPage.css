@@ -1,0 +1,228 @@
+.bulk-import {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bulk-import__header {
+  margin-bottom: 1.5rem;
+}
+
+.bulk-import__header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.bulk-import__header p {
+  color: var(--text-secondary, #6b7280);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.bulk-import__tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--border-color, #e5e7eb);
+}
+
+.bulk-import__tab {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  color: var(--text-secondary, #6b7280);
+  transition: all 0.2s;
+}
+
+.bulk-import__tab:hover {
+  color: var(--text-primary, #111827);
+}
+
+.bulk-import__tab--active {
+  color: var(--primary, #4f46e5);
+  border-bottom-color: var(--primary, #4f46e5);
+}
+
+.bulk-import__card {
+  margin-bottom: 1.5rem;
+}
+
+.bulk-import__instructions {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.bulk-import__instructions h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+
+.bulk-import__instructions ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary, #6b7280);
+  line-height: 1.8;
+}
+
+.bulk-import__upload {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.bulk-import__dropzone {
+  position: relative;
+  border: 2px dashed var(--border-color, #d1d5db);
+  border-radius: 0.5rem;
+  transition: border-color 0.2s;
+}
+
+.bulk-import__dropzone:hover {
+  border-color: var(--primary, #4f46e5);
+}
+
+.bulk-import__file-input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.bulk-import__dropzone-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary, #6b7280);
+  cursor: pointer;
+}
+
+.bulk-import__filename {
+  font-weight: 500;
+  color: var(--primary, #4f46e5);
+}
+
+.bulk-import__alert {
+  margin-top: 1rem;
+}
+
+.bulk-import__result {
+  margin-top: 1.5rem;
+}
+
+.bulk-import__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.bulk-import__stat {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--bg-secondary, #f9fafb);
+}
+
+.bulk-import__stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.bulk-import__stat-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary, #6b7280);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.bulk-import__stat--created .bulk-import__stat-value { color: #059669; }
+.bulk-import__stat--updated .bulk-import__stat-value { color: #2563eb; }
+.bulk-import__stat--failed .bulk-import__stat-value { color: #dc2626; }
+
+.bulk-import__errors {
+  margin-top: 1rem;
+}
+
+.bulk-import__errors h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #dc2626;
+  margin: 0 0 0.5rem;
+}
+
+.bulk-import__errors-list {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #fecaca;
+  border-radius: 0.375rem;
+  background: #fef2f2;
+}
+
+.bulk-import__error-row {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8125rem;
+  border-bottom: 1px solid #fecaca;
+}
+
+.bulk-import__error-row:last-child { border-bottom: none; }
+
+.bulk-import__error-row-num {
+  font-weight: 600;
+  color: #dc2626;
+  white-space: nowrap;
+}
+
+.bulk-import__error-msg {
+  color: #991b1b;
+}
+
+.bulk-import__reference {
+  margin-bottom: 2rem;
+}
+
+.bulk-import__reference h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.bulk-import__ref-table {
+  width: 100%;
+  font-size: 0.8125rem;
+  border-collapse: collapse;
+}
+
+.bulk-import__ref-table th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-secondary, #f9fafb);
+  font-weight: 600;
+  border-bottom: 2px solid var(--border-color, #e5e7eb);
+}
+
+.bulk-import__ref-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border-color, #e5e7eb);
+}
+
+.bulk-import__ref-table tr:last-child td { border-bottom: none; }
+
+@media (max-width: 640px) {
+  .bulk-import__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

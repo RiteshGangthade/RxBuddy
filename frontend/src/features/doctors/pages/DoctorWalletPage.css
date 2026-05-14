@@ -1,0 +1,92 @@
+/* Doctor wallet reuses wallet-page classes from CustomerWalletPage.css */
+/* Additional doctor-specific styles */
+
+.wallet-card--doctor .wallet-card__bg {
+  background: linear-gradient(135deg, #065f46 0%, #059669 50%, #10b981 100%);
+}
+
+.wallet-page__doctor-actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.wallet-page__doctor-actions .wallet-page__stats {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.wallet-page__commissions {
+  display: flex;
+  flex-direction: column;
+}
+
+.wallet-page__commission {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.wallet-page__commission:last-child {
+  border-bottom: none;
+}
+
+.wallet-page__commission-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.wallet-page__commission-detail {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.wallet-page__commission-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.wallet-page__commission-amount {
+  font-weight: 700;
+  font-family: var(--font-mono);
+  color: var(--color-success-dark);
+}
+
+.wallet-page__commission-paid {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+/* ── Pay Modal ── */
+
+.wallet-page__pay-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.wallet-page__pay-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 768px) {
+  .wallet-page__doctor-actions {
+    flex-direction: column;
+  }
+
+  .wallet-page__stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

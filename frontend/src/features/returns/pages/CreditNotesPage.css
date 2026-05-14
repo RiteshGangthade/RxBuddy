@@ -1,0 +1,18 @@
+.credit-notes {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.credit-notes__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0 0 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .credit-notes {
+    padding: 1rem;
+  }
+}

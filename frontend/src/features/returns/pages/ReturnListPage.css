@@ -1,0 +1,42 @@
+.return-list {
+  padding: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.return-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.return-list__header a {
+  text-decoration: none;
+}
+
+.return-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.return-list__filters {
+  margin-bottom: 1rem;
+}
+
+.return-list__filters .select-field {
+  max-width: 220px;
+}
+
+.return-list__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .return-list {
+    padding: 1rem;
+  }
+}

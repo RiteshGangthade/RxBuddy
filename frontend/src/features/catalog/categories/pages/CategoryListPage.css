@@ -1,0 +1,64 @@
+.category-list {
+  padding: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.category-list__header {
+  margin-bottom: 1.5rem;
+}
+
+.category-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+/* ── Create Form ── */
+
+.category-list__create-card {
+  margin-bottom: 1rem;
+}
+
+.category-list__create-form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.category-list__create-form .input-field {
+  flex: 1;
+}
+
+.category-list__create-form .select-field {
+  min-width: 180px;
+}
+
+/* ── Table ── */
+
+.category-list__name {
+  font-weight: 600;
+}
+
+.category-list__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 768px) {
+  .category-list {
+    padding: 1rem;
+  }
+
+  .category-list__create-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-list__create-form .select-field {
+    min-width: unset;
+  }
+}

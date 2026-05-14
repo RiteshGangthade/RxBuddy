@@ -1,0 +1,142 @@
+.return-form {
+  padding: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.return-form__header {
+  margin-bottom: 1.5rem;
+}
+
+.return-form__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0.75rem 0 0;
+}
+
+.return-form__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.return-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.return-form__lookup-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.return-form__lookup-row .input-field {
+  flex: 1;
+}
+
+.return-form__bill-info {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary, #64748b);
+}
+
+/* ── Items ── */
+
+.return-form__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.return-form__item-row {
+  display: grid;
+  grid-template-columns: 2fr 80px 1fr auto;
+  gap: 1rem;
+  align-items: flex-end;
+  padding: 1rem;
+  background: var(--color-bg-subtle, #f8fafc);
+  border-radius: var(--radius-md, 0.5rem);
+}
+
+.return-form__item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.return-form__item-name {
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+}
+
+.return-form__item-meta {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #64748b);
+}
+
+.return-form__restock-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.return-form__total {
+  margin-top: 1rem;
+  text-align: right;
+  font-size: 1.1rem;
+}
+
+/* ── Notes ── */
+
+.return-form__notes-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.return-form__label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text, #1a1a2e);
+}
+
+.return-form__textarea {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-md, 0.5rem);
+  font-size: 0.875rem;
+  font-family: inherit;
+  resize: vertical;
+  background: var(--color-bg, #fff);
+  color: var(--color-text, #1a1a2e);
+}
+
+.return-form__textarea:focus {
+  outline: none;
+  border-color: var(--color-primary, #6366f1);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.return-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .return-form {
+    padding: 1rem;
+  }
+
+  .return-form__item-row {
+    grid-template-columns: 1fr;
+  }
+}

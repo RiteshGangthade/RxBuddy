@@ -1,0 +1,55 @@
+.doctor-list {
+  padding: 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.doctor-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.doctor-list__header a {
+  text-decoration: none;
+}
+
+.doctor-list__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.doctor-list__name-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.doctor-list__doctor-name {
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+}
+
+.doctor-list__reg-num {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary, #64748b);
+}
+
+.doctor-list__pending {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.doctor-list__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .doctor-list {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,121 @@
+.stores-page {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stores-page__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.stores-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.stores-page__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.stores-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1rem;
+}
+
+.stores-page__empty {
+  text-align: center;
+  color: var(--color-text-secondary, #64748b);
+  padding: 2rem 0;
+  margin: 0;
+}
+
+/* ── Store Card ── */
+
+.stores-page__card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.stores-page__store-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text, #1a1a2e);
+  margin: 0;
+}
+
+.stores-page__badges {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.stores-page__store-code {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #64748b);
+  margin: 0 0 0.25rem;
+}
+
+.stores-page__store-address {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #64748b);
+  margin: 0 0 0.25rem;
+  line-height: 1.4;
+}
+
+.stores-page__store-phone {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #64748b);
+  margin: 0 0 0.75rem;
+}
+
+.stores-page__card-actions {
+  display: flex;
+  gap: 0.25rem;
+  border-top: 1px solid var(--color-border, #e2e8f0);
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+/* ── Modal ── */
+
+.stores-page__modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stores-page__modal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.stores-page__modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .stores-page {
+    padding: 1rem;
+  }
+
+  .stores-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stores-page__modal-row {
+    grid-template-columns: 1fr;
+  }
+}
